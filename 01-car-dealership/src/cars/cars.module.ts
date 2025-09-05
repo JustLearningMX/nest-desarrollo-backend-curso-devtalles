@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
 import { CarsController } from '@/cars/cars.controller';
-import { CarsService } from './cars.service';
+import { CarsService } from './service/cars.service';
 
 @Module({
   controllers: [CarsController],
